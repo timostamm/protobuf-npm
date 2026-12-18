@@ -1,7 +1,7 @@
 {
   "name": "protoc",
-  "version": "38.0.0-rc1",
-  "upstreamVersion": "v38.0-rc1",
+  "version": "37.1.0",
+  "upstreamVersion": "v37.1",
   "description": "Installs the protocol buffer compiler \"protoc\" for you.",
   "bin": {
     "protoc": "protoc.cjs"
