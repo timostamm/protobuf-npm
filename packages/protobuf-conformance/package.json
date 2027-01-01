@@ -37,7 +37,7 @@
     "conformance"
   ],
   "devDependencies": {
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "fflate": "^0.8.3"
   }
 }
